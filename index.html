@@ -1,67 +1,213 @@
 <!DOCTYPE html>
 <html lang="ms">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ATUR — Kerja lebih teratur, hidup lebih mudah.</title>
-<meta name="description" content="ATUR ialah ruang digital peribadi guru untuk mengurus jadual, murid, markah, PBD, semakan buku dan perancangan harian. Data disimpan dalam Google Drive sendiri.">
-<link rel="icon" href="ikon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="gaya.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATUR — Urus Kerja, Rancang Hidup, Lebih Tenang</title>
+<meta name="description" content="ATUR membantu cikgu mengurus rekod murid, markah, rekod transit PBD, semakan buku, jadual waktu dan perancangan kerja dalam satu aplikasi. Data disimpan dalam Google Drive cikgu sendiri. RM49 sekali bayar.">
+<meta property="og:title" content="ATUR — Ruang Digital Peribadi Guru">
+<meta property="og:description" content="Urus kerja, rancang hidup, lebih tenang. RM49 sekali bayar, tiada lesen tahunan.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="ikon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="gaya.css">
 </head>
 <body>
-<header class="top"><div class="wrap nav-wrap">
-  <a class="logo" href="index.html"><img src="logo.png" alt="ATUR — Kerja lebih teratur, hidup lebih mudah."></a>
-  <nav class="menu"><a href="#maksud">Maksud ATUR</a><a href="#modul">Modul</a><a href="#privasi">Privasi</a><a href="#cara">Cara mula</a><a href="#harga" class="btn btn-p">Dapatkan ATUR</a></nav>
+
+<!-- Ikon -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 3v4M17 5h4M5 17v3M3.5 18.5h3"/></symbol>
+  <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 8.5a4.75 4.75 0 0 1-.5 9.5z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2A5 5 0 0 1 21 19"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20V13M10 20V9M15 20V5M20 20v-8"/></symbol>
+  <symbol id="i-checksq" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 12.5l3 3 5.5-6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5C5.5 4 9 4 12 6c3-2 6.5-2 9-.5V19c-2.5-1.5-6-1.5-9 .5-3-2-6.5-2-9-.5z"/><path d="M12 6v13.5"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-6-6 6M9 9l4-4"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-lockcloud" viewBox="0 0 24 24"><path d="M7 17a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 7.5a4.75 4.75 0 0 1 1.5 9.2"/><rect x="9" y="13" width="7" height="6" rx="1.5"/><path d="M10.5 13v-1.5a2 2 0 0 1 4 0V13"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 17H4v-6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6h-3"/><rect x="7" y="14" width="10" height="7"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#utama"><img src="logo.png" alt="ATUR — Kerja lebih teratur, hidup lebih mudah."></a>
+  <nav class="menu">
+    <a href="#utama" class="on">Utama</a><a href="#ciri">Ciri-ciri</a><a href="#kelebihan">Kelebihan</a><a href="#privasi">Privasi</a><a href="#soalan">Soalan Lazim</a>
+    <a class="btn btn-wa" href="https://wa.me/[NO_WHATSAPP]?text=Saya%20berminat%20dengan%20ATUR" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg><span class="t">Saya </span>Berminat</a>
+  </nav>
 </div></header>
-<main>
-<section class="hero"><div class="wrap hero-grid">
-  <div class="hero-copy">
-    <div class="eyebrow"><span class="pulse"></span> RUANG DIGITAL PERIBADI GURU</div>
-    <h1>Cikgu urus banyak perkara.<br><em>Biar ATUR bantu susunkan.</em></h1>
-    <p class="lead">Daripada jadual waktu, rekod murid dan markah, sampailah tugasan serta perancangan sendiri — semuanya lebih mudah dicapai dalam satu ruang peribadi.</p>
-    <div class="cta"><a class="btn btn-p" href="#harga">Saya nak cuba ATUR <span>→</span></a><a class="btn btn-g" href="#modul">Kenali modul ATUR</a></div>
-    <div class="trust-line"><span>✓</span> Boleh dibuka melalui telefon atau komputer <span class="dot">•</span> Tiada pemasangan aplikasi</div>
-    <p class="tagline">ATUR — <strong>Kerja lebih teratur, hidup lebih mudah.</strong></p>
-  </div>
-  <div class="visual-wrap" aria-label="Paparan contoh ruang kerja ATUR">
-    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-    <div class="app-window">
-      <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>RUANG KERJA SAYA</span><b>ATUR</b></div>
-      <div class="welcome"><div><small>SELAMAT DATANG KEMBALI</small><h3>Hai, Cikgu! 👋</h3><p>Ini ringkasan urusan cikgu.</p></div><div class="avatar">C</div></div>
-      <div class="mini-stats"><div><small>JADUAL HARI INI</small><strong>5 <span>waktu</span></strong></div><div><small>TUGASAN AKAN DATANG</small><strong>3 <span>perkara</span></strong></div></div>
-      <div class="window-label">MODUL PERIBADI</div>
-      <div class="module-grid">
-        <div class="module m1"><b>◷</b><span>Jadual Waktu</span></div><div class="module m2"><b>◎</b><span>My Students</span></div><div class="module m3"><b>▤</b><span>My Exam</span></div>
-        <div class="module m4"><b>✓</b><span>My Transit</span></div><div class="module m5"><b>▣</b><span>My Book</span></div><div class="module m6"><b>▦</b><span>My Planner</span></div>
-      </div>
-      <div class="private-note"><span>🔒</span><div><strong>Ruang peribadi cikgu</strong><small>Data disimpan dalam Google Drive cikgu sendiri.</small></div></div>
+
+<!-- HERO -->
+<section class="hero" id="utama"><div class="wrap">
+  <div>
+    <span class="badge"><svg class="i"><use href="#i-spark"/></svg>Ruang Digital Peribadi Guru</span>
+    <h1>Urus Kerja,<br>Rancang Hidup,<br><em>Lebih Tenang.</em></h1>
+    <svg class="swoosh" viewBox="0 0 230 16" aria-hidden="true"><path d="M3 12C60 3 150 2 227 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+    <p class="lead">ATUR membantu cikgu mengurus rekod murid, tugasan harian, perancangan kerja dan urusan peribadi dengan lebih tersusun dalam satu aplikasi yang mudah digunakan.</p>
+    <div class="pills">
+      <div class="pill"><svg class="i"><use href="#i-laptop"/></svg>Guna di<br>telefon &amp; komputer</div>
+      <div class="pill"><svg class="i"><use href="#i-cloud"/></svg>Mudah,<br>tersusun</div>
+      <div class="pill"><svg class="i"><use href="#i-bolt"/></svg>Jimat<br>masa</div>
     </div>
-    <div class="float-note"><span>✦</span> Satu tempat. Lebih tersusun.</div>
+  </div>
+
+  <div class="devices" aria-hidden="true">
+    <div class="laptop">
+      <div class="screen">
+        <div class="app">
+          <div class="side">
+            <div class="lg"><img src="ikon.png" alt="">ATUR</div>
+            <div class="it on"><svg class="i"><use href="#i-home"/></svg>Dashboard</div>
+            <div class="it"><svg class="i"><use href="#i-users"/></svg>My Students</div>
+            <div class="it"><svg class="i"><use href="#i-chart"/></svg>My Exam</div>
+            <div class="it"><svg class="i"><use href="#i-checksq"/></svg>My Transit (PBD)</div>
+            <div class="it"><svg class="i"><use href="#i-book"/></svg>My Book</div>
+            <div class="it"><svg class="i"><use href="#i-cal"/></svg>My Planner</div>
+            <div class="it"><svg class="i"><use href="#i-gear"/></svg>Tetapan</div>
+          </div>
+          <div class="main">
+            <div class="hd">Selamat datang, Cikgu! 👋<span class="ic2"><svg class="i"><use href="#i-bell"/></svg><svg class="i"><use href="#i-user"/></svg></span></div>
+            <div class="tiles">
+              <div class="tile t-blue"><svg class="i"><use href="#i-users"/></svg><b>My Students</b></div>
+              <div class="tile t-purple"><svg class="i"><use href="#i-chart"/></svg><b>My Exam</b></div>
+              <div class="tile t-green"><svg class="i"><use href="#i-checksq"/></svg><b>My Transit (PBD)</b></div>
+              <div class="tile t-orange"><svg class="i"><use href="#i-book"/></svg><b>My Book</b></div>
+              <div class="tile t-pink"><svg class="i"><use href="#i-cal"/></svg><b>My Planner</b></div>
+              <div class="tile t-sky"><svg class="i"><use href="#i-cloud"/></svg><b>Backup</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="base"></div>
+    </div>
+    <div class="phone">
+      <div class="scr">
+        <div class="notch"></div>
+        <div class="ph-hd"><img src="logo.png" alt=""></div>
+        <div class="ttl"><svg class="i"><use href="#i-pin"/></svg>Tugasan Hari Ini</div>
+        <div class="chk"><svg class="i"><use href="#i-check"/></svg>Semak buku latihan</div>
+        <div class="chk"><svg class="i"><use href="#i-check"/></svg>Kemas kini markah</div>
+        <div class="chk"><svg class="i"><use href="#i-check"/></svg>Sedia bahan PdP</div>
+        <div class="chk"><svg class="i"><use href="#i-check"/></svg>Mesyuarat panitia</div>
+      </div>
+    </div>
   </div>
 </div></section>
-<section class="pain-section"><div class="wrap"><p class="section-kicker">KITA FAHAM RUTIN CIKGU</p><h2>Banyak yang perlu diurus.<br><em>Jangan biarkan semuanya berselerak.</em></h2><div class="pain-grid"><article><span>01</span><h3>Data di merata tempat</h3><p>Fail, helaian dan catatan berasingan kadangkala menyukarkan kita mencari semula maklumat.</p></article><article><span>02</span><h3>Urusan berulang setiap hari</h3><p>Semakan, rekod dan perancangan mengambil masa apabila semuanya perlu dibuat satu per satu.</p></article><article><span>03</span><h3>Perlu ruang untuk diri sendiri</h3><p>Selain tugas sekolah, cikgu juga perlukan tempat untuk menyusun urusan dan perancangan sendiri.</p></article></div></div></section>
-<section class="meaning-section" id="maksud"><div class="wrap"><p class="section-kicker">APA MAKSUD ATUR?</p><h2>Nama yang membawa maksud,<br><em>fungsi yang memudahkan cikgu.</em></h2><p class="sub">ATUR dibina berasaskan empat perkara utama dalam pengurusan harian guru.</p><div class="meaning-grid"><article><b>A</b><div><h3>Atur tugasan</h3><p>Susun perkara yang perlu dibuat supaya lebih jelas dan terancang.</p></div></article><article><b>T</b><div><h3>Tersusun rekod</h3><p>Simpan rekod penting guru dalam satu ruang digital peribadi.</p></div></article><article><b>U</b><div><h3>Urus murid</h3><p>Urus profil, markah, PBD dan semakan murid dengan lebih mudah.</p></div></article><article><b>R</b><div><h3>Rancang kerja</h3><p>Rancang aktiviti, tugasan dan tarikh penting agar tidak terlepas pandang.</p></div></article></div></div></section>
-<section id="modul" class="modules-section"><div class="wrap"><p class="section-kicker">KENALI ATUR</p><h2>Keperluan kerja guru,<br><em>tersusun dalam satu aplikasi.</em></h2><p class="sub">Pilih modul yang cikgu perlukan. Semua berada dalam ruang digital peribadi yang sama.</p>
-<div class="feature-grid">
-<article class="feature"><div class="feature-icon teal">◷</div><div><h3>Dashboard & Jadual Waktu</h3><p>Lihat jadual kelas hari ini sepintas lalu. Muat naik gambar jadual dan ATUR boleh membacanya secara automatik.</p></div></article>
-<article class="feature"><div class="feature-icon blue">◎</div><div><h3>My Students</h3><p>Simpan profil, foto, biodata dan catatan murid mengikut kelas. Ada juga galeri kelas dan undian rawak.</p></div></article>
-<article class="feature"><div class="feature-icon purple">▤</div><div><h3>My Exam</h3><p>Rekod markah peperiksaan dengan pengiraan gred dan peratus lulus secara automatik mengikut skala yang disediakan.</p></div></article>
-<article class="feature"><div class="feature-icon aqua">✓</div><div><h3>My Transit (PBD)</h3><p>Rekod TP mengikut Standard Kandungan, gunakan pustaka silibus yang disediakan dan cetak laporan kelas atau individu.</p></div></article>
-<article class="feature"><div class="feature-icon amber">▣</div><div><h3>My Book</h3><p>Semak buku latihan dengan mudah: sudah hantar, belum hantar atau perlu dibaiki.</p></div></article>
-<article class="feature"><div class="feature-icon pink">▦</div><div><h3>My Planner</h3><p>Susun aktiviti, tugasan dan tarikh penting dalam kalendar bulanan dengan peringatan tarikh akhir.</p></div></article>
-</div><div class="backup-strip"><div class="backup-icon">↻</div><div><strong>Backup & pulih data</strong><p>Buat salinan sandaran dan pulihkan data dengan pengesahan — tiada tindihan automatik tanpa izin.</p></div></div>
+
+<!-- MAKSUD ATUR -->
+<div class="maksud"><div class="wrap">
+  <div class="box">
+    <div class="lbl"><small>Maksud </small><span>ATUR</span></div>
+    <div class="ltr"><div class="L">A</div><b>Atur<br>tugasan</b></div>
+    <div class="ltr"><div class="L">T</div><b>Tersusun<br>rekod</b></div>
+    <div class="ltr"><div class="L">U</div><b>Urus<br>murid</b></div>
+    <div class="ltr"><div class="L">R</div><b>Rancang<br>kerja</b></div>
+  </div>
+</div></div>
+
+<!-- CIRI-CIRI -->
+<section id="ciri"><div class="wrap">
+  <h2 class="h2">Ciri-Ciri Utama ATUR</h2>
+  <div class="feat">
+    <div class="fc c1"><div class="top"><svg class="i"><use href="#i-users"/></svg><h3>My Students</h3></div><p>Profil, foto, biodata, catatan dan galeri murid mengikut kelas.</p></div>
+    <div class="fc c2"><div class="top"><svg class="i"><use href="#i-chart"/></svg><h3>My Exam</h3></div><p>Rekod markah, gred automatik dan peratus lulus.</p></div>
+    <div class="fc c3"><div class="top"><svg class="i"><use href="#i-checksq"/></svg><h3>My Transit (PBD)</h3></div><p>Rekod TP, pilihan silibus dan laporan kelas &amp; individu.</p></div>
+    <div class="fc c4"><div class="top"><svg class="i"><use href="#i-book"/></svg><h3>My Book</h3></div><p>Semakan buku latihan dengan cepat, mudah dan kemas.</p></div>
+    <div class="fc c5"><div class="top"><svg class="i"><use href="#i-cal"/></svg><h3>My Planner</h3></div><p>Kalendar, aktiviti dan peringatan tugasan.</p></div>
+  </div>
+  <div class="extra" id="kelebihan">
+    <div class="ex"><svg class="i"><use href="#i-clock"/></svg><div><b>Jadual Waktu di Dashboard</b><span>Lihat kelas hari ini sepintas lalu. Muat naik gambar jadual dan ATUR membacanya secara automatik.</span></div></div>
+    <div class="ex"><svg class="i"><use href="#i-spark"/></svg><div><b>Silibus PBD sedia guna</b><span>Pilih silibus yang telah disediakan, terus rekod TP untuk setiap Standard Kandungan.</span></div></div>
+    <div class="ex"><svg class="i"><use href="#i-printer"/></svg><div><b>Laporan sedia cetak</b><span>Cetak laporan murid, PBD, markah dan semakan buku dengan satu klik.</span></div></div>
+  </div>
 </div></section>
-<section id="privasi" class="privacy-section"><div class="wrap privacy-grid"><div><p class="section-kicker">PRIVASI DIUTAMAKAN</p><h2>Data cikgu,<br><em>kekal dalam Drive cikgu.</em></h2><p class="privacy-lead">ATUR direka sebagai ruang digital peribadi. Rekod yang cikgu masukkan disimpan dalam Google Sheet dan folder di Google Drive akaun cikgu sendiri.</p><a class="text-link" href="privasi.html">Baca Dasar Privasi ATUR →</a></div><div class="privacy-card"><div class="shield">⌑</div><h3>Ruang berasingan untuk setiap guru</h3><ul><li>Pangkalan data peribadi setiap guru</li><li>Foto murid disimpan secara peribadi</li><li>ATUR mengakses fail yang diciptanya sahaja</li><li>Backup dan pemulihan dengan pengesahan</li><li>Tiada kata laluan murid disimpan</li></ul><div class="drive-label"><span>G</span> Google Drive cikgu sendiri</div></div></div></section>
-<section id="cara" class="how-section"><div class="wrap"><p class="section-kicker">MUDAH UNTUK BERMULA</p><h2>Tiga langkah sahaja.</h2><p class="sub">Tak perlu pasang aplikasi atau sediakan sistem sendiri.</p><div class="steps"><article><b>01</b><h3>Beli & terima kod</h3><p>Selepas pembayaran, cikgu akan menerima pautan ATUR dan kod pengaktifan.</p></article><article><b>02</b><h3>Buka & aktifkan</h3><p>Buka pautan menggunakan akaun Google dan masukkan kod pengaktifan.</p></article><article><b>03</b><h3>Terus susun urusan</h3><p>Isi nama dan sekolah. Pangkalan data peribadi akan dicipta secara automatik dalam Drive cikgu.</p></article></div></div></section>
-<section id="harga" class="price-section"><div class="wrap price-wrap"><div><p class="section-kicker">MULA SUSUN URUSAN CIKGU</p><h2>Lebih teratur,<br><em>tanpa tambah kerumitan.</em></h2><p class="price-copy">Pembelian sekali sahaja. Tiada bayaran atau pembaharuan tahunan.</p><div class="price-points"><span>✓ Semua modul ATUR</span><span>✓ Pustaka silibus PBD sedia guna</span><span>✓ Kemas kini aplikasi</span><span>✓ Sokongan melalui WhatsApp</span></div></div><div class="price-card"><div class="price-label">PEMBELIAN SEKALI SAHAJA</div><div class="price-amount">RM49</div><p>Akses peribadi untuk seorang guru.</p><a class="btn btn-p full" href="https://wa.me/60126748330?text=Saya%20berminat%20dengan%20aplikasi%20ATUR">Saya berminat dengan aplikasi ATUR <span>→</span></a><small class="price-foot">Tiada lesen tahunan. Kod pengaktifan untuk satu akaun Google.</small></div></div></section>
-<section class="faq-section" id="soalan"><div class="wrap faq-wrap"><p class="section-kicker">ADA SOALAN?</p><h2>Soalan lazim.</h2>
-<details><summary>Perlukah saya memasang aplikasi?</summary><p>Tidak. ATUR dibuka melalui pelayar web seperti Chrome atau Safari di telefon dan komputer.</p></details>
-<details><summary>Akaun Google mana yang sesuai digunakan?</summary><p>Kami syorkan akaun Gmail peribadi. Sesetengah akaun organisasi sekolah mungkin menyekat aplikasi luar daripada mengakses Google Drive.</p></details>
-<details><summary>Siapa yang boleh melihat data saya?</summary><p>Data disimpan dalam Google Drive cikgu sendiri. Penjual ATUR tidak mempunyai akses kepada pangkalan data peribadi cikgu.</p></details>
-<details><summary>Adakah perlu bayar setiap tahun?</summary><p>Tidak. ATUR ditawarkan dengan bayaran sekali sahaja sebanyak RM49. Tiada pembaharuan tahunan.</p></details>
-<details><summary>Bolehkah kod pengaktifan dikongsi?</summary><p>Tidak. Setiap kod terikat kepada satu akaun Google dan tidak boleh digunakan semula pada akaun lain.</p></details>
-<details><summary>Mengapa Google memaparkan skrin kebenaran?</summary><p>ATUR memerlukan kebenaran untuk mencipta Google Sheet dan folder dalam Drive cikgu. Cikgu boleh menyemak dan membatalkan akses ini pada tetapan Akaun Google pada bila-bila masa.</p></details>
+
+<!-- PERIBADI -->
+<section class="peribadi"><div class="wrap">
+  <div class="notepad">
+    <h3>Bukan Sekadar<br>Urusan Sekolah...</h3>
+    <div class="r"><svg class="i"><use href="#i-checksq"/></svg>Rancang tugasan sendiri</div>
+    <div class="r"><svg class="i"><use href="#i-checksq"/></svg>Kawal jadual harian</div>
+    <div class="r"><svg class="i"><use href="#i-checksq"/></svg>Simpan nota &amp; idea</div>
+    <div class="r"><svg class="i"><use href="#i-checksq"/></svg>Urus aktiviti peribadi</div>
+    <div class="r" style="border:0"><svg class="i"><use href="#i-checksq"/></svg>Lebih fokus &amp; tenang</div>
+    <svg class="leaf" viewBox="0 0 90 90" aria-hidden="true"><path d="M10 85C20 55 40 30 80 10C70 45 50 70 10 85z" fill="#58B985"/><path d="M10 85C35 60 55 38 80 10" stroke="#2E8B57" stroke-width="2" fill="none"/></svg>
+  </div>
+  <div>
+    <h2>Untuk Keperluan<br>Peribadi Cikgu Juga!</h2>
+    <p>ATUR bukan hanya untuk rekod murid, tetapi juga ruang perancangan dan pengurusan kerja peribadi cikgu agar lebih seimbang, tersusun dan tenang.</p>
+    <div class="cup" aria-hidden="true">
+      <div class="cal"><div class="ch"></div><div class="cg"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="mug"></div>
+    </div>
+  </div>
 </div></section>
-</main>
-<footer><div class="wrap footer-wrap"><div><img src="logo.png" alt="ATUR" class="footer-logo"><p>Kerja lebih teratur, hidup lebih mudah.</p></div><div class="footer-links"><a href="privasi.html">Dasar Privasi</a><a href="terma.html">Terma Penggunaan</a><a href="mailto:worksmartcikgu@gmail.com">worksmartcikgu@gmail.com</a></div><small>© <span id="yr"></span> Worksmart Cikgu. Hak cipta terpelihara.</small></div></footer>
-<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
-</body></html>
+
+<!-- PRIVASI + HARGA -->
+<section class="trust" id="privasi"><div class="wrap">
+  <div class="dr">
+    <div class="drv"><svg class="i"><use href="#i-lockcloud"/></svg></div>
+    <div><h3>Data Anda,<br>Dalam Google Drive Anda</h3><p>Semua rekod disimpan dalam Google Drive cikgu sendiri. Privasi terjamin dan hanya cikgu yang mempunyai akses.</p></div>
+  </div>
+  <ul class="ticks">
+    <li><svg class="i"><use href="#i-check"/></svg>Data tersimpan di akaun Google anda</li>
+    <li><svg class="i"><use href="#i-check"/></svg>Tidak dikongsi dengan guru lain</li>
+    <li><svg class="i"><use href="#i-check"/></svg>Foto murid disimpan secara peribadi</li>
+    <li><svg class="i"><use href="#i-check"/></svg>Backup &amp; pulih data dengan selamat</li>
+  </ul>
+  <div class="price" id="harga">
+    <div class="amt">RM49</div>
+    <div class="tag">Bayaran sekali sahaja</div>
+    <div class="sm">Tiada lesen tahunan</div>
+  </div>
+</div></section>
+
+<div class="ctaBig">
+  <a class="btn btn-wa" href="https://wa.me/[NO_WHATSAPP]?text=Saya%20berminat%20dengan%20ATUR" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Saya Berminat dengan ATUR<svg class="i"><use href="#i-arrow"/></svg></a>
+  <div class="note">Hubungi kami melalui WhatsApp. Selepas pembayaran, anda menerima pautan ATUR dan kod pengaktifan.</div>
+</div>
+
+<!-- SOALAN LAZIM -->
+<section id="soalan" style="padding-top:20px"><div class="wrap faq">
+  <h2 class="h2">Soalan Lazim</h2>
+  <details><summary>Bagaimana cara mula menggunakan ATUR?</summary><p>Selepas pembayaran, anda menerima pautan ATUR dan satu kod pengaktifan. Buka pautan dengan akaun Google anda, benarkan akses, masukkan kod, kemudian isi nama dan sekolah. Siap!</p></details>
+  <details><summary>Perlukah saya memasang apa-apa?</summary><p>Tidak. ATUR dibuka melalui pelayar web (Chrome, Safari dan lain-lain) di telefon atau komputer.</p></details>
+  <details><summary>RM49 untuk berapa lama?</summary><p>Bayaran sekali sahaja. Tiada yuran tahunan atau bulanan untuk akaun yang diaktifkan.</p></details>
+  <details><summary>Akaun Google mana yang boleh digunakan?</summary><p>Kami syorkan akaun Gmail peribadi. Sesetengah akaun organisasi, contohnya akaun sekolah, mungkin menyekat aplikasi luar daripada mengakses Google Drive.</p></details>
+  <details><summary>Siapa yang boleh melihat data murid saya?</summary><p>Hanya anda. Data disimpan dalam Google Drive anda sendiri. Penjual ATUR tidak mempunyai akses kepada pangkalan data anda.</p></details>
+  <details><summary>Bolehkah saya berkongsi kod dengan rakan?</summary><p>Tidak. Setiap kod terikat kepada satu akaun Google dan tidak boleh digunakan semula.</p></details>
+  <details><summary>Kenapa Google memaparkan skrin kebenaran?</summary><p>ATUR memerlukan kebenaran untuk mencipta Google Sheet dan folder dalam Drive anda. ATUR hanya mengakses fail yang diciptanya sendiri. Anda boleh membatalkan akses ini pada bila-bila masa di tetapan Akaun Google anda.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <div>© <span id="yr"></span> <span class="ph">[NAMA PERNIAGAAN]</span>. ATUR — Kerja lebih teratur, hidup lebih mudah.</div>
+  <div><a href="privasi.html">Dasar Privasi</a><a href="terma.html">Terma Penggunaan</a><a href="mailto:[EMEL]">Hubungi</a></div>
+</div></footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+// Tanda menu aktif ikut seksyen
+(function () {
+  var links = [].slice.call(document.querySelectorAll('nav.menu a[href^="#"]:not(.btn)'));
+  var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function onScroll() {
+    var y = window.scrollY + 120, cur = 0;
+    secs.forEach(function (s, i) { if (s && s.getBoundingClientRect().top + window.scrollY <= y) cur = i; });
+    links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+})();
+</script>
+</body>
+</html>

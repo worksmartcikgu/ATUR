@@ -253,3 +253,12 @@ footer a{color:#fff;text-decoration:none;margin-right:18px}
   .hg-amt{font-size:54px}
   .hg-no{gap:6px}.hg-no div{font-size:11.5px;padding:10px 4px}.hg-no span{font-size:19px}
 }
+
+/* Demo CTA */
+.heroCta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.heroCta .btn{font-size:17px;padding:14px 24px;border-radius:999px}
+.btn-demo{background:#fff;color:#2b3a9b!important;border:2px solid #2b3a9b;box-shadow:0 10px 22px -14px rgba(30,42,120,.6)}
+.btn-demo:hover{background:#eef0ff}
+.demoNote{font-size:14px;color:#6a7390;margin:10px 0 0}
+.heroCta .btn{white-space:nowrap}
+@media(max-width:600px){.heroCta{flex-direction:column}.heroCta .btn{width:100%;font-size:16px;padding:14px 18px}}
